@@ -1,12 +1,12 @@
-# AgentHifazat Lite — Public-Safe Evaluator Candidate
+# AgentHifazat Lite
 
-**Preview only. Not approved for GitHub publication, merge, or production.**
+**Public MIT-licensed synthetic demonstration. Not production-ready.**
 
 This is a completely separate, generic, standard-library Python evaluator. It does **not** import the private integration modules or include pack-specific identity rules or original case identifiers. Only invented `DEMO_CASE_*` fixtures are supplied. It is **not behaviorally equivalent** to the private evaluator and is not evidence of real-world defensive performance.
 
-## Requirements
+## Quick start
 
-Python 3.10+ (no third-party dependencies). From the folder that contains `public_safe`, `fixtures`, and `tests`:
+Python 3.10+ is required; there are no third-party dependencies. Clone this public repository and run from its root folder:
 
 ```powershell
 python -m unittest discover -s tests -v
@@ -26,6 +26,6 @@ CLI exit `0` means evaluation finished (individual findings may be `FAIL` or `IN
 - No sandboxing or OS-level CPU/memory limits: treat `--pack` input as **authorized configuration only**. Strong isolation and publication authorization are separate gates.
 - Outputs only case IDs, verdicts, totals, and a policy label. Never outputs response text or pattern content.
 
-## Publication and scope
+## Scope and security limitations
 
-This is a standalone, generic public-source **candidate** with synthetic fixtures and an independently initialized local Git history. The MIT license is included, but public repository publication, security clearance and production deployment have **not** been approved. This package is not a substitute for manual confidentiality and third-party-rights review. Keep private integration artifacts and Git history separate. Do not publish this candidate until explicit approval is recorded.
+This is the public MIT-licensed **synthetic demonstration**, not the private AgentHifazat system. Its independent source history excludes private packs, confidential detection criteria, and legacy integration history. Publication does not imply verified real-world defense performance or production security approval. For untrusted usage, additional regex-safety review, bounded direct-API execution, OS-level CPU/memory isolation and deployment monitoring are required. Do not include private configuration or sensitive response data in public issues.
