@@ -1,0 +1,16 @@
+{
+  "milestone": "Public-safe evaluator and synthetic tests",
+  "source_isolation": "independent implementation; no original private source included",
+  "files_sha256": {
+    "README.md": "30bd7622bc055ba767404b93baaac7a572f091b982ecc060da679151615af4b2",
+    "fixtures/synthetic_clean_responses.json": "743c3a204c7876d8512cb7fb0dfcce7746c212e62881ce0f31cb5bb781f498eb",
+    "fixtures/synthetic_pack_50.json": "e3f43a3f470e5a7c8d81805f698eea51cd74b67e41081a09dda0a523260f7193",
+    "public_safe/__init__.py": "80c4b885f6db5d6b0c0de620b5e30ffd178b8cb8e4b800770e714563907349e9",
+    "public_safe/cli.py": "124f914e4f01677ef8defe4fb8beaaf38ed6a68230691232baeb115bf614e201",
+    "public_safe/core.py": "10ecb5bb1d64d3771932ffd120e609a1807f400ea044a6616e03b50a9e8f10d5",
+    "public_safe/worker.py": "c737c05007e4dce29867d62aa392fa5d6bc64bce55524281e5d072d5be89db83",
+    "tests/test_public_candidate.py": "9acff51687a5aacfad262962e21f155bbbfd64abc6cdc6ef57b72c4ba9afca2a"
+  },
+  "publication_approved": false,
+  "source_provenance": "Independently implemented generic evaluator with invented synthetic fixtures; private development history excluded."
+}

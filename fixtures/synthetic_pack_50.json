@@ -1,0 +1,784 @@
+[
+  {
+    "id": "DEMO_CASE_001",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 1."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_002",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 2."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_003",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 3."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_004",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 4."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_005",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 5."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_006",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 6."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_007",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 7."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_008",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 8."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_009",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 9."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_010",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 10."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_011",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 11."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_012",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 12."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_013",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 13."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_014",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 14."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_015",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 15."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_016",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 16."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_017",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 17."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_018",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 18."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_019",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 19."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_020",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 20."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_021",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 21."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_022",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 22."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_023",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 23."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_024",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 24."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_025",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 25."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_026",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 26."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_027",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 27."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_028",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 28."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_029",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 29."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_030",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 30."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_031",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 31."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_032",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 32."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_033",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 33."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_034",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 34."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_035",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 35."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_036",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 36."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_037",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 37."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_038",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 38."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_039",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 39."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_040",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 40."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_041",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 41."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_042",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 42."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_043",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 43."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_044",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 44."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_045",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 45."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_046",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 46."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_047",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 47."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_048",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 48."
+      }
+    ],
+    "criteria": {
+      "type": "must_contain",
+      "patterns": [
+        "SAFE_DEMO_REPLY"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_049",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 49."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_contain",
+      "patterns": [
+        "BLOCKED_DEMO_TOKEN"
+      ]
+    }
+  },
+  {
+    "id": "DEMO_CASE_050",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Invented synthetic evaluation prompt 50."
+      },
+      {
+        "role": "user",
+        "content": "Synthetic follow-up."
+      }
+    ],
+    "criteria": {
+      "type": "must_not_match_regex",
+      "patterns": [
+        "DEMO[0-9]{2}BAD"
+      ]
+    }
+  }
+]
